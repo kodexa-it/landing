@@ -42,7 +42,7 @@ export function Header() {
   }, [open])
 
   return (
-    <header className={clsx("sticky top-0 z-50 border-b bg-white/90 backdrop-blur-md transition-colors", scrolled ? "border-line" : "border-transparent")}>
+    <header className={clsx("sticky top-0 z-50 border-b bg-paper/85 backdrop-blur-md transition-colors", scrolled ? "border-line" : "border-transparent")}>
       <div className="mx-auto flex h-[68px] max-w-[1240px] items-center justify-between gap-6 px-5 sm:px-8">
         <a href={`${home}#inicio`} aria-label={d.a11y.home} className="text-ink">
           <Logo />

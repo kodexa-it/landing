@@ -121,7 +121,7 @@ export function ContactForm() {
           <a
             href={whatsappFromForm(locale, values.name, label)} target="_blank" rel="noopener noreferrer"
             onClick={() => trackEvent("click_whatsapp", { section: "contacto-exito", service: values.service })}
-            className="inline-flex h-12 items-center rounded-full bg-ink px-6 text-[0.95rem] font-medium text-white transition-colors hover:bg-brand hover:text-ink"
+            className="inline-flex h-12 items-center rounded-full bg-ink px-6 text-[0.95rem] font-medium text-white transition-colors hover:bg-brand hover:text-white"
           >
             {t.continueWa}
           </a>
@@ -172,7 +172,7 @@ export function ContactForm() {
 
       {status === "error" && <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-800">{serverMsg}</p>}
 
-      <button type="submit" disabled={busy} className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-ink px-6 text-[0.95rem] font-medium text-white transition-colors hover:bg-brand hover:text-ink disabled:cursor-wait disabled:opacity-70 sm:w-auto">
+      <button type="submit" disabled={busy} className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-brand px-6 text-[0.95rem] font-medium text-white shadow-[var(--shadow-brand)] transition-colors hover:bg-brand-ink disabled:cursor-wait disabled:opacity-70 sm:w-auto">
         {busy && <Loader2 className="size-4 animate-spin" aria-hidden />}
         {busy ? t.sending : t.send}
       </button>

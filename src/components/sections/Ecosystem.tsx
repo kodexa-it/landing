@@ -22,7 +22,7 @@ function Tag({ n, name }: { n: string; name: string }) {
 export function Ecosystem({ d }: { d: Dict }) {
   const e = d.ecosystem
   return (
-    <section id="ecosistema" className="bg-mist py-24 lg:py-32">
+    <section id="ecosistema" className="bg-white py-24 lg:py-32">
       <div className="mx-auto max-w-[1240px] px-5 sm:px-8">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
           <Reveal>
@@ -41,7 +41,7 @@ export function Ecosystem({ d }: { d: Dict }) {
         <div className="mt-16 grid grid-cols-1 gap-5 lg:grid-cols-12">
           {/* WEB */}
           <Reveal className="lg:col-span-7">
-            <article className="flex h-full flex-col overflow-hidden rounded-[1.5rem] border border-line bg-white p-7 shadow-soft sm:p-9">
+            <article className="flex h-full flex-col overflow-hidden rounded-[1.5rem] border border-line bg-paper p-7 sm:p-9">
               <Tag n="01" name={e.web.name} />
               <h3 className="t-h3 max-w-md">{e.web.title}</h3>
               <p className="mt-4 max-w-lg text-muted">
@@ -61,7 +61,7 @@ export function Ecosystem({ d }: { d: Dict }) {
 
           {/* NEXO */}
           <Reveal delay={0.08} className="lg:col-span-5">
-            <article className="relative flex h-full flex-col overflow-hidden rounded-[1.5rem] bg-ink p-7 text-white sm:p-9">
+            <article className="on-dark relative flex h-full flex-col overflow-hidden rounded-[1.5rem] bg-ink p-7 text-white shadow-[0_40px_70px_-45px_rgb(16_17_20/0.6)] sm:p-9">
               <div className="bg-dots-dark pointer-events-none absolute inset-0" aria-hidden />
               <div className="relative flex h-full flex-col">
                 <div className="flex items-center justify-between">

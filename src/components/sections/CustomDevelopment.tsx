@@ -14,10 +14,10 @@ function SystemArt() {
       </g>
       <path className="flow-line" d="M210 210 L340 80 M210 210 L90 320" stroke="var(--color-brand)" strokeWidth="1.5" />
       {[[80, 90], [340, 80], [350, 250], [90, 320]].map(([x, y]) => (
-        <g key={`${x}-${y}`}><circle cx={x} cy={y} r="22" fill="#111" stroke="rgb(255 255 255 / 0.35)" /><circle cx={x} cy={y} r="5" fill="#fff" /></g>
+        <g key={`${x}-${y}`}><circle cx={x} cy={y} r="22" fill="#101114" stroke="rgb(255 255 255 / 0.35)" /><circle cx={x} cy={y} r="5" fill="#fff" /></g>
       ))}
       <circle cx="210" cy="210" r="46" fill="var(--color-brand)" opacity="0.12" />
-      <circle cx="210" cy="210" r="30" fill="#111" stroke="var(--color-brand)" strokeWidth="1.5" />
+      <circle cx="210" cy="210" r="30" fill="#101114" stroke="var(--color-brand)" strokeWidth="1.5" />
       <circle cx="210" cy="210" r="9" fill="var(--color-brand)" className="node-pulse" />
     </svg>
   )
@@ -26,7 +26,7 @@ function SystemArt() {
 export function CustomDevelopment({ d }: { d: Dict }) {
   const c = d.custom
   return (
-    <section id="desarrollo-a-medida" className="on-dark relative overflow-hidden bg-[#0b0b0b] py-24 text-white lg:py-32">
+    <section id="desarrollo-a-medida" className="on-dark relative overflow-hidden bg-ink py-24 text-white lg:py-32">
       <div className="bg-dots-dark pointer-events-none absolute inset-0" aria-hidden />
       <div className="relative mx-auto grid grid-cols-1 max-w-[1240px] items-center gap-14 px-5 sm:px-8 lg:grid-cols-[1.1fr_0.9fr]">
         <div>

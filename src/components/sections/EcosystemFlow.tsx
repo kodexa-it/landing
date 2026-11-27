@@ -85,7 +85,7 @@ export function EcosystemFlow({ d }: { d: Dict }): ReactNode {
         <Reveal delay={0.12} className="mt-10">
           <div className="on-dark flex flex-col gap-5 rounded-2xl bg-ink p-7 text-white sm:flex-row sm:items-center sm:justify-between sm:p-9">
             <div className="flex items-start gap-5">
-              <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-brand text-ink"><TrendingUp className="size-5" aria-hidden /></span>
+              <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-brand text-white"><TrendingUp className="size-5" aria-hidden /></span>
               <div>
                 <p className="t-label text-brand">{f.growLabel}</p>
                 <p className="mt-2 max-w-2xl text-white/75">

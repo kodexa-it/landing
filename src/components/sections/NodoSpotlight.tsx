@@ -22,7 +22,7 @@ export function NodoSpotlight({ d }: { d: Dict }) {
           <div className="flex flex-col">
             <div className="flex flex-wrap items-center gap-3">
               <p className="t-label text-white/50"><span className="text-brand">03</span> {n.name}</p>
-              <span className="t-label rounded-full bg-brand px-3 py-1 text-ink">{n.badge}</span>
+              <span className="t-label rounded-full bg-brand px-3 py-1 text-white">{n.badge}</span>
               <BetaBadge d={d} />
             </div>
             <h3 className="t-h2 mt-6">{n.title}</h3>

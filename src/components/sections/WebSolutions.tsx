@@ -104,7 +104,7 @@ export function WebSolutions({ d }: { d: Dict }) {
           {/* Institucional Pro: tratamiento destacado */}
           <Reveal delay={0.08} className="lg:col-span-12">
             <article className="relative overflow-hidden rounded-[1.75rem] border-2 border-ink bg-white p-7 sm:p-10">
-              <span className="t-label absolute right-6 top-6 rounded-full bg-brand px-3 py-1 text-ink">{w.pro.badge}</span>
+              <span className="t-label absolute right-6 top-6 rounded-full bg-brand px-3 py-1 text-white">{w.pro.badge}</span>
               <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
                 <div>
                   <p className="t-label flex items-center gap-2 text-muted"><span className="text-brand-ink">03</span> {w.pro.title}</p>
@@ -128,7 +128,7 @@ export function WebSolutions({ d }: { d: Dict }) {
                 <h3 className="t-h3 mt-3">{w.bridge.tag}</h3>
                 <p className="mt-2 max-w-xl text-white/65">{w.bridge.text}</p>
               </div>
-              <span className="inline-flex h-12 shrink-0 items-center gap-2 rounded-full bg-white px-6 font-medium text-ink transition-colors group-hover:bg-brand">
+              <span className="inline-flex h-12 shrink-0 items-center gap-2 rounded-full bg-white px-6 font-medium text-ink transition-colors group-hover:bg-brand group-hover:text-white">
                 {w.bridge.cta} <ArrowDownRight className="size-4" aria-hidden />
               </span>
             </a>

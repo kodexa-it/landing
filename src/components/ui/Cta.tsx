@@ -11,11 +11,11 @@ import type { CtaContext } from "@/types"
 type Variant = "primary" | "secondary" | "ghost" | "ghost-light" | "light" | "outline-light"
 
 const styles: Record<Variant, string> = {
-  primary: "bg-ink text-white hover:bg-brand hover:text-ink",
-  secondary: "border border-ink/15 bg-white text-ink hover:border-ink hover:bg-ink hover:text-white",
+  primary: "bg-brand text-white shadow-[var(--shadow-brand)] hover:bg-brand-ink",
+  secondary: "border border-ink/12 bg-white/70 text-ink backdrop-blur hover:border-brand/40 hover:bg-white",
   ghost: "text-ink hover:text-brand-ink px-0 py-0 h-auto",
-  "ghost-light": "text-white hover:text-brand px-0 py-0 h-auto",
-  light: "bg-white text-ink hover:bg-brand",
+  "ghost-light": "text-white hover:text-brand-soft px-0 py-0 h-auto",
+  light: "bg-white text-ink hover:bg-brand hover:text-white",
   "outline-light": "border border-white/25 text-white hover:border-white hover:bg-white hover:text-ink",
 }
 

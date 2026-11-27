@@ -27,7 +27,7 @@ export function WhatsappFloat() {
       tabIndex={visible ? 0 : -1}
       onClick={() => trackEvent("click_whatsapp", { section: "flotante", cta_type: "float" })}
       className={clsx(
-        "fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-[max(1.25rem,env(safe-area-inset-right))] z-40 inline-flex h-14 items-center gap-2.5 rounded-full bg-ink px-5 text-white shadow-lift ring-1 ring-white/10 transition-all duration-300 hover:bg-brand hover:text-ink",
+        "fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-[max(1.25rem,env(safe-area-inset-right))] z-40 inline-flex h-14 items-center gap-2.5 rounded-full bg-ink px-5 text-white shadow-lift ring-1 ring-white/10 transition-all duration-300 hover:bg-brand hover:text-white",
         visible ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-4 opacity-0",
       )}
     >

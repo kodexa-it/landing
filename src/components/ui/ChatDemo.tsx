@@ -36,7 +36,7 @@ export function ChatDemo({ messages, footer, variant, className }: { messages: C
   }, [inView, reduce, messages])
 
   const user = variant === "dark" ? "bg-white/10" : "bg-mist"
-  const bot = variant === "dark" ? "bg-brand text-ink" : "bg-ink text-white"
+  const bot = variant === "dark" ? "bg-brand text-white" : "bg-ink text-white"
   const dot = variant === "dark" ? "bg-ink" : "bg-white"
 
   return (

@@ -7,7 +7,7 @@ import { Reveal } from "@/components/ui/Reveal"
 export function Hero({ d }: { d: Dict }) {
   const h = d.hero
   return (
-    <section id="inicio" className="relative overflow-hidden">
+    <section id="inicio" className="hero-atmos relative overflow-hidden">
       <div className="bg-grid pointer-events-none absolute inset-0" aria-hidden />
       <div className="relative mx-auto grid grid-cols-1 max-w-[1240px] items-center gap-14 px-5 pb-20 pt-14 sm:px-8 lg:grid-cols-[1.1fr_0.9fr] lg:gap-10 lg:pb-28 lg:pt-24">
         <div>

@@ -13,27 +13,15 @@ import { isPreview, site } from "@/lib/config"
 import { getDict, homePath, isLocale, localeMeta, locales } from "@/lib/i18n"
 import "../globals.css"
 
-// IBM Plex alojada en el proyecto (licencia OFL, ver src/app/fonts): el build no depende de Google Fonts.
-const plexSans = localFont({
-  src: [
-    { path: "../fonts/ibm-plex-sans-latin-300-normal.woff2", weight: "300", style: "normal" },
-    { path: "../fonts/ibm-plex-sans-latin-400-normal.woff2", weight: "400", style: "normal" },
-    { path: "../fonts/ibm-plex-sans-latin-500-normal.woff2", weight: "500", style: "normal" },
-    { path: "../fonts/ibm-plex-sans-latin-600-normal.woff2", weight: "600", style: "normal" },
-  ],
-  variable: "--font-plex-sans",
-  display: "swap",
-})
-const plexMono = localFont({
-  src: [{ path: "../fonts/ibm-plex-mono-latin-400-normal.woff2", weight: "400", style: "normal" }],
-  variable: "--font-plex-mono",
-  display: "swap",
-})
+// Tipografías alojadas en el proyecto (licencia OFL, ver src/app/fonts): el build no depende de Google Fonts.
+const geist = localFont({ src: "../fonts/geist-latin-var.woff2", weight: "100 900", variable: "--font-geist", display: "swap" })
+const geistMono = localFont({ src: "../fonts/geist-mono-latin-var.woff2", weight: "100 900", variable: "--font-geist-mono", display: "swap" })
+const manrope = localFont({ src: "../fonts/manrope-latin-var.woff2", weight: "200 800", variable: "--font-manrope", display: "swap" })
 
 export const dynamicParams = false
 export const generateStaticParams = () => locales.map((lang) => ({ lang }))
 
-export const viewport: Viewport = { themeColor: "#ffffff", colorScheme: "light", width: "device-width", initialScale: 1 }
+export const viewport: Viewport = { themeColor: "#f7f7f5", colorScheme: "light", width: "device-width", initialScale: 1 }
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang } = await params
@@ -75,7 +63,7 @@ export default async function RootLayout({ children, params }: { children: React
   if (!isLocale(lang)) notFound()
   const d = getDict(lang)
   return (
-    <html lang={localeMeta[lang].htmlLang} className={`${plexSans.variable} ${plexMono.variable}`}>
+    <html lang={localeMeta[lang].htmlLang} className={`${geist.variable} ${geistMono.variable} ${manrope.variable}`}>
       <body>
         <I18nProvider locale={lang} d={d}>
           <TrackingNoScript />

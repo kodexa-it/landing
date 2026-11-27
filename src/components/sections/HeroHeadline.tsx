@@ -13,7 +13,7 @@ export function HeroHeadline({ words: list, label }: { words: string[]; label: s
       {words.map((w, i) => (
         <span key={w.t} aria-hidden className="relative inline-block overflow-hidden pb-[0.14em] align-top" style={{ marginBottom: "-0.14em" }}>
           <motion.span
-            className={w.accent ? "relative inline-block text-brand" : "inline-block"}
+            className={w.accent ? "text-accent relative inline-block" : "inline-block"}
             initial={reduce ? false : { y: "110%", rotate: 3 }}
             animate={{ y: 0, rotate: 0 }}
             transition={{ duration: 0.8, delay: 0.1 + i * 0.07, ease: [0.22, 1, 0.36, 1] }}
