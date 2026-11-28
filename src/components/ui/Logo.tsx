@@ -4,7 +4,7 @@ import clsx from "clsx"
 export function LogoMark({ className }: { className?: string }) {
   return (
     <svg viewBox="150 122 215 240" className={clsx("h-7 w-auto", className)} aria-hidden="true" fill="currentColor" stroke="currentColor" strokeWidth="22" strokeLinejoin="round">
-      <path d="M171 146h66v96l-68 100h-2c-6 0-1-6-1-10Z" />
+      <path d="M171 146h66v96l-70 100Z" />
       <path d="M252 238 334 148h12v90Z" />
       <path d="M254 258 342 316v26h-88Z" />
     </svg>
