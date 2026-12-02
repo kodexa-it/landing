@@ -59,14 +59,14 @@ export function Ecosystem({ d }: { d: Dict }) {
             </article>
           </Reveal>
 
-          {/* NEXO */}
+          {/* ELIO */}
           <Reveal delay={0.08} className="lg:col-span-5">
             <article className="on-dark relative flex h-full flex-col overflow-hidden rounded-[1.5rem] bg-ink p-7 text-white shadow-[0_40px_70px_-45px_rgb(16_17_20/0.6)] sm:p-9">
               <div className="bg-dots-dark pointer-events-none absolute inset-0" aria-hidden />
               <div className="relative flex h-full flex-col">
                 <div className="flex items-center justify-between">
                   <p className="t-label flex items-center gap-2 text-white/50"><span className="text-brand">02</span> {e.nexo.name} <BetaBadge d={d} /></p>
-                  <Image src="/logos/nexo-mark.png" alt="" width={28} height={28} className="size-7 rounded-md" />
+                  <Image src="/logos/elio-mark.png" alt="" width={28} height={28} className="size-7 rounded-md" />
                 </div>
                 <h3 className="t-h3 mt-5">{e.nexo.title}</h3>
                 <p className="mt-4 text-white/65">

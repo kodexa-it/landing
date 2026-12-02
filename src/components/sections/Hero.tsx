@@ -31,7 +31,7 @@ export function Hero({ d }: { d: Dict }) {
           <Reveal delay={0.24}>
             <ul className="t-label mt-12 flex flex-wrap gap-x-6 gap-y-2 text-muted">
               <li><span className="text-ink">Web</span> {h.pills.web}</li>
-              <li><span className="text-ink">Nexo</span> {h.pills.nexo}</li>
+              <li><span className="text-ink">Elio</span> {h.pills.nexo}</li>
               <li><a href="#nodo" className="inline-flex items-center gap-1.5 hover:text-ink"><span className="size-1.5 rounded-full bg-brand" aria-hidden /><span className="text-ink">Nodo</span> {h.pills.nodo}</a></li>
               <li><span className="text-brand-ink">Kodexa</span> {h.pills.kodexa}</li>
             </ul>

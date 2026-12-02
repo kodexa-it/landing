@@ -17,7 +17,7 @@ function Layer({ className, delay, depth, mx, my, children }: { className: strin
   )
 }
 
-/** Composición del hero: Web, Nexo y Nodo conectados, con parallax sutil y líneas que se encienden en secuencia. */
+/** Composición del hero: Web, Elio y Nodo conectados, con parallax sutil y líneas que se encienden en secuencia. */
 export function HeroVisual() {
   const { d } = useI18n()
   const v = d.hero.visual
@@ -49,7 +49,7 @@ export function HeroVisual() {
   const nexo = (
     <div className="float-slow rounded-2xl border border-line bg-white/95 p-4 shadow-lift backdrop-blur">
       <div className="mb-3 flex items-center justify-between">
-        <span className="flex items-center gap-2 text-sm font-semibold"><span className="size-2 rounded-full bg-brand" /> Nexo</span>
+        <span className="flex items-center gap-2 text-sm font-semibold"><span className="size-2 rounded-full bg-brand" /> Elio</span>
         <span className="t-label text-[0.58rem] text-muted">{d.common.example}</span>
       </div>
       <ChatDemo variant="light" messages={v.chat as ChatMsg[]} className="!text-[0.76rem]" />

@@ -1,7 +1,7 @@
 # Kodexa — Landing V2
 
 Landing comercial de una sola página: **Tu negocio, conectado para crecer.**
-Presenta el ecosistema **Web + Nexo + Nodo**, el proyecto Waste Treatment, las soluciones web, el desarrollo a medida y el contacto.
+Presenta el ecosistema **Web + Elio + Nodo**, el proyecto Waste Treatment, las soluciones web, el desarrollo a medida y el contacto.
 
 Aplicación independiente del sitio institucional (`../kodexa-landing`, que no se modifica ni se importa).
 
@@ -53,7 +53,7 @@ con parámetros `section`, `service`, `product` y `cta_type`. Nunca se envían d
 - **Analítica y consentimiento:** el sitio original muestra un banner de consentimiento antes de activar GTM/Clarity. Esta V2 no lo incluye: si se activan los IDs, conviene portar ese banner o resolver el consentimiento dentro de GTM. No instalar el mismo contenedor dos veces en un mismo dominio.
 - **Waste Treatment:** el sitio del cliente todavía no tiene dominio publicado. "Ver proyecto" lleva al caso de estudio en kodexa.ar; cuando exista la URL real, cambiar `wasteTreatmentCaseUrl` en `src/lib/config.ts`.
 - **Capturas de Nodo:** vienen de `assets/video-nodo` y muestran **datos de demostración** (rotulado en la interfaz). El estado público de Nodo está "pendiente de confirmar" en el sitio original, por eso no se declara un estado.
-- **Mockups conceptuales:** la conversación de Nexo y los wireframes de las soluciones web son ilustrativos y están rotulados como ejemplo.
+- **Mockups conceptuales:** la conversación de Elio y los wireframes de las soluciones web son ilustrativos y están rotulados como ejemplo.
 - **Open Graph:** `public/og-image.png` es una imagen propia de la V2 (1200×630).
 
 ## Estructura
@@ -75,7 +75,7 @@ src/
 - GTM: dos contenedores, `GTM-KQFJZWBN` y `GTM-W9J59DDB` (variable `NEXT_PUBLIC_GTM_IDS`, separados por coma; comparten dataLayer y consentimiento, así que un evento llega a ambos). Se instala con el snippet estándar (head + noscript) y **solo carga en producción**; en desarrollo, `NEXT_PUBLIC_TRACKING_DEV=true`.
 - Google Ads: además de los contenedores, se carga la etiqueta global `AW-18538458634` y se dispara la conversión "Vista de página" (`AW-18538458634/RFQ9CNPq1bUdEIrc6YdF`, valor 1 ARS) en cada carga de la landing. La etiqueta `AW-18538458634` ya la configura el contenedor `GTM-W9J59DDB`; la landing solo dispara la conversión (cargar también `gtag.js` duplicaba la etiqueta). Si ese contenedor se quita, usar `NEXT_PUBLIC_GOOGLE_ADS_STANDALONE=true`. Se desactiva vaciando `NEXT_PUBLIC_GOOGLE_ADS_ID`.
 - Los eventos (`click_whatsapp`, `form_submit`, etc.) se envían a `window.dataLayer`; hay que crear triggers y tags en el contenedor.
-- Animaciones: titular con revelado por palabra, hero con parallax al puntero, chats de Nexo que se "escriben", partículas en el flujo, barra de progreso de scroll y listas escalonadas. Todo respeta `prefers-reduced-motion`.
+- Animaciones: titular con revelado por palabra, hero con parallax al puntero, chats de Elio que se "escriben", partículas en el flujo, barra de progreso de scroll y listas escalonadas. Todo respeta `prefers-reduced-motion`.
 
 ## Idiomas (ES / EN), consentimiento y página de gracias
 
