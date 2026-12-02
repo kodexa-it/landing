@@ -15,7 +15,7 @@ export const site = {
   whatsappDisplay: "+54 9 11 7814-8150",
   instagram: "https://www.instagram.com/kodexa.it/",
   linkedin: "https://www.linkedin.com/in/kodexa-it-58623a446/",
-  nexoUrl: "https://nexo.kodexa.ar/",
+  nexoUrl: "https://elio.kodexa.ar/",
   nodoUrl: "https://nodo.kodexa.ar/",
   /** Caso de estudio publicado en el sitio institucional (Waste Treatment aún no tiene dominio propio publicado). */
   wasteTreatmentCaseUrl: "https://kodexa.ar/recursos/de-los-requerimientos-a-una-solucion-digital-a-medida",

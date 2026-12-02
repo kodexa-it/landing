@@ -111,7 +111,7 @@ export const es = {
       ],
       chatFooter: "Consulta lista para derivar al equipo comercial",
       cta: "Conocé Elio",
-      cta2: "Ver nexo.kodexa.ar",
+      cta2: "Ver elio.kodexa.ar",
     },
   },
   nodo: {

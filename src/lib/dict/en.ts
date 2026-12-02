@@ -113,7 +113,7 @@ export const en: Dict = {
       ],
       chatFooter: "Inquiry ready to hand over to the sales team",
       cta: "Discover Elio",
-      cta2: "Visit nexo.kodexa.ar",
+      cta2: "Visit elio.kodexa.ar",
     },
   },
   nodo: {
